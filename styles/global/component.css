@@ -33,9 +33,126 @@
 }
 
 .btn{
+  transition: 
+    transform 0.4s ease,
+    box-shadow 0.4s ease,
+    opacity 0.4s ease;
   font-family: var(--font-body);
   color: var(--chess-white);
   border: 2px solid var(--gold-primary);
+}
+
+.btn:hover, .btn:focus-visible {
+  box-shadow: 0 0px 24px rgba(0, 0, 0, 0.3);
+  opacity: 0.8;
+  transform: scale(1.04);
+  background-color: var(--gold-primary);
+  color: black;
+}
+
+.anchorLink{
+    transition: transform 0.4s ease,
+              background-color 0.4s ease,
+              padding 0.4s ease,
+              border-radius 0.4s ease;
+}
+
+.anchorLink:hover {
+  transform: scale(1.04);
+  background-color: var(--gold-light);
+  padding: 0.5rem;
+  border-radius: var(--radius-md);
+}
+
+.anchorLink:hover .linkContentContainer {
+  color: black;
+  font-weight: var(--fw-bold);
+}
+
+.anchorLink:hover .linkNumber {
+  background-color: var(--gold-primary);
+  color: black;
+}
+
+/* arrow slide right */
+.btn:hover .arrowMoveRight {
+  transform: translateX(10px);
+}
+
+.arrowMoveRight {
+  transition: transform 0.5s ease;
+}
+
+.anchorLink:hover .arrowMoveRight {
+  transform: translateX(10px);
+  color: black;
+}
+
+.nextLink:hover .arrowMoveRight {
+  transform: translateX(10px);
+}
+
+/* arrow slide left */
+.arrowMoveLeft {
+  transition: transform 0.5s ease;
+}
+
+.previousLink:hover .arrowMoveLeft {
+  transform: translateX(-10px);
+}
+
+.backBtn:hover .arrowMoveLeft {
+  transform: translateX(-5px);
+}
+
+.previousLink{
+  transition: 
+    transform 0.4s ease,
+    background-color 0.4s ease,
+    opacity 0.4s ease;
+    
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--chess-white);
+  padding:  0.5rem 1.5rem 0.5rem 1.5rem;
+  border-radius: var(--radius-full);
+  justify-content: center;
+  gap: 2rem;
+  width: 100%;
+  max-width: 12rem;
+}
+
+.previousLink:hover {
+  opacity: 0.8;
+  transform: scale(1.04);
+  background-color: var(--gold-primary);
+  border: none;
+  color: black
+}
+
+.previousLink:hover .previousText,
+.previousLink:hover .previousTitle,
+.previousLink:hover .arrowMoveLeft {
+  color: black;
+}
+
+.nextLink{
+  transition: transform 0.5s;
+}
+.nextLink:hover{
+  box-shadow: 0 0px 24px rgba(0, 0, 0, 0.3);
+  opacity: 0.8;
+  transform: scale(1.04);
+}
+
+.nextLinkHome:hover{
+  box-shadow: 0 0px 24px rgba(0, 0, 0, 0.3);
+  opacity: 0.8;
+  transform: scale(1.04);
+}
+
+.nextLinkHome {
+  transition: transform 0.5s;
 }
 
 .heroNumber{
@@ -43,8 +160,113 @@
   color: var(--text-primary);
 }
 
-.backBtn{
+.backBtn {
   color: var(--gold-light);
   display: flex;
+  align-items: center;
   gap: 0.7rem;
+  position: relative;
+  width: fit-content;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.backBtn::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 2px;
+  background-color: var(--gold-primary);
+  transition: width 0.4s ease;
+}
+
+.backBtn:hover::after {
+  width: 100%;
+}
+
+/* ========== animation ======== */
+
+.flip-scale-up-hor {
+	-webkit-animation: flip-scale-up-hor 0.5s linear both;
+	animation: flip-scale-up-hor 0.5s linear both;
+}
+
+@-webkit-keyframes flip-scale-up-hor {
+  0% {
+    -webkit-transform: scale(1) rotateX(0);
+            transform: scale(1) rotateX(0);
+  }
+  50% {
+    -webkit-transform: scale(2) rotateX(-90deg);
+            transform: scale(2) rotateX(-90deg);
+  }
+  100% {
+    -webkit-transform: scale(1) rotateX(1deg);
+            transform: scale(1) rotateX(1deg);
+  }
+}
+
+
+.scale-up-ver-top {
+	-webkit-animation: scale-up-ver-top 0.5s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
+  animation: scale-up-ver-top 0.5s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
+}
+
+@-webkit-keyframes scale-up-ver-top {
+  0% {
+    -webkit-transform: scaleY(0.8);
+            transform: scaleY(0.8);
+    -webkit-transform-origin: 100% 0%;
+            transform-origin: 100% 0%;
+  }
+  100% {
+    -webkit-transform: scaleY(1);
+            transform: scaleY(1);
+    -webkit-transform-origin: 100% 0%;
+            transform-origin: 100% 0%;
+  }
+}
+@keyframes scale-up-ver-top {
+  0% {
+    -webkit-transform: scaleY(0.8);
+            transform: scaleY(0.8);
+    -webkit-transform-origin: 100% 0%;
+            transform-origin: 100% 0%;
+  }
+  100% {
+    -webkit-transform: scaleY(1);
+            transform: scaleY(1);
+    -webkit-transform-origin: 100% 0%;
+            transform-origin: 100% 0%;
+  }
+}
+
+
+.rotate-vert-center {
+	-webkit-animation: rotate-vert-center 0.5s cubic-bezier(0.455, 0.030, 0.515, 0.955) both;
+  animation: rotate-vert-center 0.5s cubic-bezier(0.455, 0.030, 0.515, 0.955) both;
+}
+
+@-webkit-keyframes rotate-vert-center {
+  0% {
+    -webkit-transform: rotateY(0);
+            transform: rotateY(0);
+  }
+  100% {
+    -webkit-transform: rotateY(360deg);
+            transform: rotateY(360deg);
+  }
+}
+@keyframes rotate-vert-center {
+  0% {
+    -webkit-transform: rotateY(0);
+            transform: rotateY(0);
+  }
+  100% {
+    -webkit-transform: rotateY(360deg);
+            transform: rotateY(360deg);
+  }
 }

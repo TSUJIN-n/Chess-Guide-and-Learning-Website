@@ -26,8 +26,8 @@
         <div class="nav-content">
           <div class="nav-img-title-container">
             <img
-              class="nav-logo"
-              src="assets/images/home/logo.svg"
+              class="nav-logo rotate-vert-center"
+              src="../assets/images/home/logo.svg"
               alt="chess-logo"
             />
             <h2 class="nav-title">CHESS FUNDAMENTALS</h2>
@@ -36,43 +36,34 @@
             <i class="fa-solid fa-bars"></i>
           </button>
         </div>
-        <ul class="nav-list">
-          <li class="nav-item">
-            <span class="nav-link-icon">
-              <i class="fa-solid fa-house"></i>
-            </span>
-            <a class="nav-link" href="index.html"> Home </a>
-          </li>
-          <li class="nav-item">
-            <span class="nav-link-icon">
-              <i class="fa-solid fa-chess-board"></i>
-            </span>
-            <a class="nav-link" href="pages/chess-basics.html">
-              Chess Basics
-            </a>
-          </li>
-          <li class="nav-item">
-            <span class="nav-link-icon">
-              <i class="fa-solid fa-chess"></i>
-            </span>
-            <a class="nav-link" href="pages/chess-pieces.html">
-              Chess Pieces
-            </a>
-          </li>
-          <li class="nav-item">
-            <span class="nav-link-icon">
-              <i class="fa-jelly-fill fa-regular fa-gamepad"></i>
-            </span>
-            <a class="nav-link" href="pages/how-to-play.html"> How to Play </a>
-          </li>
-        </ul>
+        <div class="nav-list">
+          <a class="nav-link" href="index.html">
+            <i class="fa-solid fa-house nav-link-icon"></i>
+            <span class="nav-text">Home</span>
+          </a>
+
+          <a class="nav-link" href="pages/chess-basics.html">
+            <i class="fa-solid fa-chess-board nav-link-icon"></i>
+            <span class="nav-text">Chess Basics </span>
+          </a>
+
+          <a class="nav-link" href="pages/chess-pieces.html">
+            <i class="fa-solid fa-chess nav-link-icon"></i>
+            <span class="nav-text">Chess Pieces</span>
+          </a>
+
+          <a class="nav-link" href="pages/how-to-play.html">
+            <i class="fa-jelly-fill fa-regular fa-gamepad nav-link-icon"></i>
+            <span class="nav-text">How to Play</span>
+          </a>
+        </div>
       </nav>
     </header>
 
     <!-- Main Section -->
     <main>
       <section class="hero-section">
-        <div class="hero-container container">
+        <div class="hero-container container scale-up-ver-top">
           <div class="hero-content">
             <ul class="hero-tag-list">
               <li class="tag">LEARN</li>
@@ -90,7 +81,7 @@
             <div class="button-container">
               <a class="btn" href="pages/chess-basics.html">
                 Start Learning
-                <i class="fa-solid fa-chevron-right"></i>
+                <i class="fa-solid fa-chevron-right arrowMoveRight"></i>
               </a>
             </div>
           </div>
@@ -104,7 +95,7 @@
 
       <section class="card-section">
         <div class="card-container container">
-          <div class="card-content">
+          <div class="card-content scale-up-ver-top">
             <img
               class="card-icon"
               src="assets/images/home/Begineer.svg"
@@ -115,7 +106,7 @@
               No prior experience needed. start from the basics.
             </p>
           </div>
-          <div class="card-content">
+          <div class="card-content scale-up-ver-top">
             <img
               class="card-icon"
               src="assets/images/home/Brain.svg"
@@ -126,7 +117,7 @@
               Clear lessons and easy-to-follow explanation.
             </p>
           </div>
-          <div class="card-content">
+          <div class="card-content scale-up-ver-top">
             <img
               class="card-icon"
               src="assets/images/home/target-arrow.svg"
@@ -137,7 +128,7 @@
               Improve with practical tips and real examples
             </p>
           </div>
-          <div class="card-content">
+          <div class="card-content scale-up-ver-top">
             <img
               class="card-icon"
               src="assets/images/home/crown.svg"
@@ -151,7 +142,7 @@
 
       <section class="wlc-section">
         <div class="wlc-container container">
-          <div class="wlc-content">
+          <div class="wlc-content scale-up-ver-top">
             <div class="wlc-text-container">
               <p class="tag">WHY LEARN CHESS?</p>
               <h2 class="wlc-title">More Than just a Game</h2>
@@ -188,7 +179,7 @@
               </div>
             </div>
           </div>
-          <div class="featured-container">
+          <div class="featured-container scale-up-ver-top">
             <p class="tag">FEATURED</p>
             <h2 class="featured-title">Chess Basics</h2>
             <p class="text-description">
@@ -198,7 +189,7 @@
             <div class="featured-button-container">
               <a class="btn" href="pages/chess-basics.html"
                 >Learn More
-                <i class="fa-solid fa-chevron-right"></i>
+                <i class="fa-solid fa-chevron-right arrowMoveRight"></i>
               </a>
             </div>
           </div>
@@ -219,61 +210,77 @@
           </p>
         </div>
         <div class="footer-piece-container">
-          <div class="footer-item-container">
-            <a target="_blank" href="https://www.chess.com/terms/chess-king"
-              ><img
-                class="footer-piece-img"
-                src="assets/images/chess-basics/king.png"
-                alt="kingPiece"
-            /></a>
+          <a
+            class="footer-item-container scale-up-ver-top"
+            target="_blank"
+            href="https://www.chess.com/terms/chess-king"
+            ><img
+              class="footer-piece-img"
+              src="assets/images/chess-basics/king.png"
+              alt="kingPiece"
+            />
             <p class="text-description">King</p>
-          </div>
-          <div class="footer-item-container">
-            <a target="_blank" href="https://www.chess.com/terms/chess-queen"
-              ><img
-                class="footer-piece-img"
-                src="assets/images/chess-basics/queen.png"
-                alt="QueenPiece"
-            /></a>
+          </a>
+
+          <a
+            class="footer-item-container scale-up-ver-top"
+            target="_blank"
+            href="https://www.chess.com/terms/chess-queen"
+            ><img
+              class="footer-piece-img"
+              src="assets/images/chess-basics/queen.png"
+              alt="QueenPiece"
+            />
             <p class="text-description">Queen</p>
-          </div>
-          <div class="footer-item-container">
-            <a target="_blank" href="https://www.chess.com/terms/chess-bishop"
-              ><img
-                class="footer-piece-img"
-                src="assets/images/chess-basics/bishop.png"
-                alt="bishopPiece"
-            /></a>
+          </a>
+
+          <a
+            class="footer-item-container scale-up-ver-top"
+            target="_blank"
+            href="https://www.chess.com/terms/chess-bishop"
+            ><img
+              class="footer-piece-img"
+              src="assets/images/chess-basics/bishop.png"
+              alt="bishopPiece"
+            />
             <p class="text-description">Bishop</p>
-          </div>
-          <div class="footer-item-container">
-            <a target="_blank" href="https://www.chess.com/terms/chess-knight"
-              ><img
-                class="footer-piece-img"
-                src="assets/images/chess-basics/knight.png"
-                alt="knightPiece"
-            /></a>
+          </a>
+
+          <a
+            class="footer-item-container scale-up-ver-top"
+            target="_blank"
+            href="https://www.chess.com/terms/chess-knight"
+            ><img
+              class="footer-piece-img"
+              src="assets/images/chess-basics/knight.png"
+              alt="knightPiece"
+            />
             <p class="text-description">knight</p>
-          </div>
-          <div class="footer-item-container">
-            <a target="_blank" href="https://www.chess.com/terms/chess-rook"
-              ><img
-                class="footer-piece-img"
-                src="assets/images/chess-basics/rook.png"
-                alt="rookPiece"
-            /></a>
+          </a>
+
+          <a
+            class="footer-item-container scale-up-ver-top"
+            target="_blank"
+            href="https://www.chess.com/terms/chess-rook"
+            ><img
+              class="footer-piece-img"
+              src="assets/images/chess-basics/rook.png"
+              alt="rookPiece"
+            />
             <p class="text-description">Rook</p>
-          </div>
-          <div class="footer-item-container">
-            <a target="_blank" href="https://www.chess.com/terms/chess-pawn"
-              ><img
-                class="footer-piece-img"
-                src="assets/images/chess-basics/pawn.png"
-                alt="pawnPiece"
-              />
-            </a>
+          </a>
+
+          <a
+            class="footer-item-container scale-up-ver-top"
+            target="_blank"
+            href="https://www.chess.com/terms/chess-pawn"
+            ><img
+              class="footer-piece-img"
+              src="assets/images/chess-basics/pawn.png"
+              alt="pawnPiece"
+            />
             <p class="text-description">Pawn</p>
-          </div>
+          </a>
         </div>
       </div>
     </footer>

@@ -34,7 +34,7 @@
   gap: var(--size-xl);
 
 }
-.nav-link{
+.nav-text{
   color: var(--text-secondary);
   font-size: var(--fs-p);
   font-family: var(--font-body);
@@ -63,12 +63,9 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    gap: 0.4rem;
   }
-.nav-item{
-  display: flex;
-  gap: 0.4rem;
-}
-
+  
 @media (max-width: 43.75rem) {
   .menu-btn{
     display: block;
@@ -98,7 +95,5 @@
     border-radius: var(--radius-sm);
     padding: 1rem;
     display: none;
-    
   }
-
 }

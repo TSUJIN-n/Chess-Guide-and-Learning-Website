@@ -32,7 +32,7 @@
         <div class="nav-content">
           <div class="nav-img-title-container">
             <img
-              class="nav-logo"
+              class="nav-logo rotate-vert-center"
               src="../assets/images/home/logo.svg"
               alt="chess-logo"
             />
@@ -42,39 +42,34 @@
             <i class="fa-solid fa-bars"></i>
           </button>
         </div>
-        <ul class="nav-list">
-          <li class="nav-item">
-            <span class="nav-link-icon">
-              <i class="fa-solid fa-house"></i>
-            </span>
-            <a class="nav-link" href="../index.html"> Home </a>
-          </li>
-          <li class="nav-item">
-            <span class="nav-link-icon">
-              <i class="fa-solid fa-chess-board"></i>
-            </span>
-            <a class="nav-link" href="chess-basics.html"> Chess Basics </a>
-          </li>
-          <li class="nav-item">
-            <span class="nav-link-icon">
-              <i class="fa-solid fa-chess"></i>
-            </span>
-            <a class="nav-link" href="chess-pieces.html"> Chess Pieces </a>
-          </li>
-          <li class="nav-item">
-            <span class="nav-link-icon">
-              <i class="fa-jelly-fill fa-regular fa-gamepad"></i>
-            </span>
-            <a class="nav-link" href="how-to-play.html"> How to Play </a>
-          </li>
-        </ul>
+        <div class="nav-list">
+          <a class="nav-link" href="../index.html">
+            <i class="fa-solid fa-house nav-link-icon"></i>
+            <span class="nav-text">Home</span>
+          </a>
+
+          <a class="nav-link" href="chess-basics.html">
+            <i class="fa-solid fa-chess-board nav-link-icon"></i>
+            <span class="nav-text">Chess Basics </span>
+          </a>
+
+          <a class="nav-link" href="chess-pieces.html">
+            <i class="fa-solid fa-chess nav-link-icon"></i>
+            <span class="nav-text">Chess Pieces</span>
+          </a>
+
+          <a class="nav-link" href="how-to-play.html">
+            <i class="fa-jelly-fill fa-regular fa-gamepad nav-link-icon"></i>
+            <span class="nav-text">How to Play</span>
+          </a>
+        </div>
       </nav>
     </header>
 
     <!-- Main Section -->
     <main>
       <section class="hero-section">
-        <div class="hero-container container">
+        <div class="hero-container container scale-up-ver-top">
           <div class="hero-text-container">
             <p class="tag hero-tag">CHESS BASICS</p>
             <h1 class="h1-title hero-title">
@@ -99,7 +94,7 @@
       <section class="chess-fundamentals">
         <div class="chessboard-pieces-objective-rule-container container">
           <div class="chessboard-piece-container">
-            <div class="chessboard-container">
+            <div class="chessboard-container scale-up-ver-top">
               <!-- ChessBoard -->
               <div class="chessboard-text-container">
                 <h2 class="h2-title">The Chessboard</h2>
@@ -158,7 +153,7 @@
             </div>
 
             <!-- ChessPieces -->
-            <div class="chess-pieces-container">
+            <div class="chess-pieces-container scale-up-ver-top">
               <div class="chess-text-container">
                 <h2 class="h2-title">The Pieces</h2>
                 <p class="text-description">
@@ -248,7 +243,7 @@
             </div>
           </div>
           <!-- The Objective -->
-          <div class="objective-chess-rule-container">
+          <div class="objective-chess-rule-container scale-up-ver-top">
             <div class="objective-container">
               <div class="objective-text-container">
                 <h2 class="h2-title">The Objective</h2>
@@ -361,7 +356,7 @@
           </div>
 
           <!-- Quick Recap -->
-          <div class="quick-recap-container">
+          <div class="quick-recap-container scale-up-ver-top">
             <div class="quick-recap-content-container">
               <div class="quick-recap-title-container">
                 <img
@@ -395,7 +390,7 @@
               <div class="quick-recap-button-container">
                 <a class="btn" href="chess-pieces.html"
                   >Next: Learn the Pieces
-                  <i class="fa-solid fa-chevron-right"></i
+                  <i class="fa-solid fa-chevron-right arrowMoveRight"></i
                 ></a>
               </div>
             </div>
