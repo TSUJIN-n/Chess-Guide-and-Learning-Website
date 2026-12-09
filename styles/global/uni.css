@@ -6,6 +6,10 @@
   list-style-type: none;
 }
 
+body{
+  background-color: var(--bg-primary);
+}
+
 :root {
 
       /* COLORS */
